@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "evidence": "Offline finite sensitivity study. No physical qualification or population inference.",
+  "runtime": "Python 3.12 standard library. No network, provider calls, random sampling or spend.",
+  "retention": "No substitutions. Record all scheduled cases including infeasible and unsupported outcomes. Abort on invariant breach. First capture is exclusive. Change a frozen method only in a successor.",
+  "study": "AE-09-continuous",
+  "trigger": "The 20% HEFA pilot outperformed the apparent 10% FT winner of the sparser main grid. Treating a grid preference as continuous would mislead.",
+  "hypothesis": "After allowing every volume fraction from 0 to 0.5, the base constrained grid preference remains FT.",
+  "parent_sha256": "4525e4cd28edea2189db7aa3a3469e637108ba0dc4f96184271a144659026b54",
+  "method": "Optimize exactly on energy share, respecting the original volume, price and feedstock constraints. Recalculate via bisection on volume in the original evaluator. Require 1e-10 absolute agreement after 52 iterations and no regression against feasible grid points. Retain all comparisons on existing scenarios without new confirmation claims.",
+  "analysis": "Pilot uses the base scenario. Main covers the four previously observed perturbations. No changes to the first result or exported 30% cards."
+}

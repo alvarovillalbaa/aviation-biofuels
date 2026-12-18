@@ -1,0 +1,78 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "evidence": "Offline finite sensitivity study. No physical qualification or population inference.",
+  "runtime": "Python 3.12 standard library. No network, provider calls, random sampling or spend.",
+  "retention": "No substitutions. Record all scheduled cases including infeasible and unsupported outcomes. Abort on invariant breach. First capture is exclusive. Change a frozen method only in a successor.",
+  "study": "AE-09",
+  "hypothesis": "On equal delivered lower-heating-value energy, forestry FT has the largest lifecycle reduction at equal blend volume. Does the preference survive supply and price constraints?",
+  "pilot_volume_fraction": [
+    0,
+    0.2
+  ],
+  "main_volume_fraction": [
+    0,
+    0.1,
+    0.3,
+    0.5
+  ],
+  "fleet_MJ": 1000000,
+  "max_premium_fraction": 0.35,
+  "inputs": "Climate intensities from ICAO CORSIA March 2024 Tables 1 through 3 and the conventional jet baseline. ICAO process table A1, A2, A5 motivates a 0.5 blend ceiling. All other numbers are authored scenario inputs with no compatibility or procurement claim.",
+  "pathways": {
+    "jet": {
+      "gCO2e_MJ": 89,
+      "MJ_kg": 43,
+      "kg_m3": 800,
+      "EUR_kg": 0.8
+    },
+    "HEFA_UCO": {
+      "gCO2e_MJ": 13.9,
+      "MJ_kg": 44,
+      "kg_m3": 760,
+      "EUR_kg": 1.55,
+      "feedstock_kg": 10000,
+      "yield_kg_kg": 0.65
+    },
+    "FT_forest": {
+      "gCO2e_MJ": 8.3,
+      "MJ_kg": 43.7,
+      "kg_m3": 765,
+      "EUR_kg": 2.4,
+      "feedstock_kg": 100000,
+      "yield_kg_kg": 0.14
+    },
+    "ATJ_forest": {
+      "gCO2e_MJ": 23.8,
+      "MJ_kg": 43.4,
+      "kg_m3": 770,
+      "EUR_kg": 1.85,
+      "feedstock_kg": 100000,
+      "yield_kg_kg": 0.12
+    }
+  },
+  "scenarios": {
+    "base": {},
+    "FT_lower_cost": {
+      "FT_forest": {
+        "EUR_kg": 1.35
+      }
+    },
+    "HEFA_scarce": {
+      "HEFA_UCO": {
+        "feedstock_kg": 2500
+      }
+    },
+    "FT_high_process_emissions": {
+      "FT_forest": {
+        "gCO2e_MJ": 24
+      }
+    },
+    "ATJ_lower_cost": {
+      "ATJ_forest": {
+        "EUR_kg": 1.2
+      }
+    }
+  },
+  "analysis": "Pilot tests base only. Main tests all five scenarios. Compare each single-pathway blend to jet. Minimize gCO2e per MJ among feasible blends. Do not pool supplies. Export base 30% cards for AE-03. Audit mass, volume, cost and intensity using a separate mass-fraction calculation to relative tolerance 1e-10."
+}
